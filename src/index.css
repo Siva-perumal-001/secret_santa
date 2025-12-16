@@ -1,0 +1,40 @@
+
+@import "tailwindcss";
+    body { font-family: system-ui; }
+
+    .snowfall {
+        position: fixed;
+        inset: 0;
+        background-image: url("https://i.imgur.com/N7ETzFO.png");
+        background-repeat: repeat;
+        animation: snow 25s linear infinite;
+        opacity: 0.15;
+        pointer-events: none;
+        z-index: 5;   /* 🔥 CHANGE THIS */
+      }
+      
+      
+      @keyframes snow {
+        from {
+          background-position: 0 0;
+        }
+        to {
+          background-position: 0 1200px;
+        }
+      }
+      
+      .glow-text {
+        text-shadow:
+          0 0 6px rgba(34,197,94,0.9),
+          0 0 14px rgba(34,197,94,0.6);
+      }
+      
+      @keyframes glowPulse {
+        0%, 100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.7;
+        }
+      }
+      
